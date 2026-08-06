@@ -1151,3 +1151,16 @@ fact=she carried over 2,000 passengers, split between a first class of about 640
 fact=she finished her career cruising out of Sydney and was retired in 1986.
 fact=she became a floating hotel and museum in Japan at Beppu, then moved to China as an attraction in Shanghai and later Dalian.
 fact=a storm holed her at Dalian in June 2004 and left her listing, and she was sold to Chinese breakers in 2005.
+
+[Duck Yacht.mp3]
+name=the Duck Yacht, from Fortnite
+fact=not a real ship at all, but a giant rubber duck that floats as a superyacht in Fortnite.
+fact=she is the vessel of Cluster, the humanoid rubber-duck character introduced in Fortnite Chapter 7 Season 3.
+fact=she is moored out in the archipelago at the south-western edge of the island, near the Cluster Coast landmark.
+fact=she is shaped like a bath toy scaled up until it could carry a crew, complete with a beak for a bow.
+fact=she has a dancefloor aboard, and Fortnite hands out a weekly quest simply for emoting on it.
+fact=her stretch of coast also stages a rubber duck race, four ducks tearing through Heatwave Harbor with power-ups scattered along the route.
+fact=follow that duck race to the finish and two cannons fire out some of the best loot of the season.
+fact=Cluster Coast nearby hides a secret Duck Vault, opened with a key carried by a suspicious duck in sunglasses.
+fact=she is the only vessel on this soundboard whose horn was designed by a games studio rather than a shipyard.
+fact=she keeps company here with the other make-believe vessels, the S.S. Anne from Pokémon and Disney's Liberty Belle riverboat.
