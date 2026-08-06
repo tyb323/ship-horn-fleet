@@ -1163,4 +1163,4 @@ fact=her stretch of coast also stages a rubber duck race, four ducks tearing thr
 fact=follow that duck race to the finish and two cannons fire out some of the best loot of the season.
 fact=Cluster Coast nearby hides a secret Duck Vault, opened with a key carried by a suspicious duck in sunglasses.
 fact=she is the only vessel on this soundboard whose horn was designed by a games studio rather than a shipyard.
-fact=she keeps company here with the other make-believe vessels, the S.S. Anne from Pokémon and Disney's Liberty Belle riverboat.
+fact=she shares this soundboard with the S.S. Anne from Pokémon, the only other vessel here that exists purely inside a game.
