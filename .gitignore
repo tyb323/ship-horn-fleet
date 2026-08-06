@@ -1,0 +1,9 @@
+# Never publish anything with credentials or keys.
+# This repo is ONLY the public fleet page — no Streamer.bot C#, no key files.
+*.cs
+*_key.txt
+*key*.txt
+aisstream_key*
+vesselapi_key*
+actions.json*
+*.bak*
