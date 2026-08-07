@@ -29,6 +29,8 @@
 
 [titanic.mp3]
 name=the RMS Titanic
+line=White Star Line
+fate=Sank 1912 after striking an iceberg
 fact=lost on her maiden voyage after striking an iceberg on April 14, 1912. More than 1,500 souls went down with her.
 fact=at 882 feet, she was the largest moving object ever built by human hands at the time of her launch.
 fact=she carried lifeboats for barely half the people aboard — the regulations of 1912 technically required only 16 boats.
@@ -42,6 +44,8 @@ fact=both her sisters, the Olympic and the Britannic, share this soundboard with
 
 [olympic.mp3]
 name=the RMS Olympic
+line=White Star Line
+fate=Scrapped 1935
 fact=Titanic's older sister, and the only one of the three sisters to live a long, full life. Her crews called her "Old Reliable."
 fact=the only merchant ship of WWI credited with sinking an enemy warship — she rammed and sank the German submarine U-103 in 1918.
 fact=in 1911 she collided with the cruiser HMS Hawke, and the repairs pulled workers away from her sister Titanic, delaying Titanic's maiden voyage.
@@ -55,6 +59,8 @@ fact=built at Harland and Wolff in Belfast, she and Titanic were laid down side 
 
 [britannic.mp3]
 name=the HMHS Britannic
+line=White Star Line
+fate=Sank 1916 after striking a mine
 fact=the third and largest of the Olympic-class sisters — built after the Titanic disaster with a double hull and giant lifeboat cranes to correct her sister's fatal flaws.
 fact=she never carried a single paying passenger — completed in wartime, she went straight into service as His Majesty's Hospital Ship Britannic.
 fact=she struck a German mine in Greece's Kea Channel on November 21, 1916 and sank in just 55 minutes — three times faster than Titanic. Astonishingly, all but 30 of the roughly 1,060 aboard survived.
@@ -68,6 +74,8 @@ fact=requisitioned by the Royal Navy in 1915, she was painted white with a green
 
 [carpathia.mp3]
 name=the RMS Carpathia
+line=Cunard Line
+fate=Torpedoed and sunk 1918
 fact=the ship that answered Titanic's distress call. She raced 58 miles through the ice in darkness and rescued all 705 survivors from the lifeboats.
 fact=on the night of the Titanic rescue her engineers pushed her far past her design limits — a 14-knot ship driven to over 17 knots through an ice field.
 fact=for saving the Titanic's survivors, her captain Arthur Rostron was knighted and awarded the US Congressional Gold Medal.
@@ -81,6 +89,8 @@ fact=racing through the ice toward the sinking Titanic, Captain Rostron had extr
 
 [mauretania.mp3]
 name=the RMS Mauretania
+line=Cunard Line
+fate=Scrapped 1935
 fact=the fastest ship on the Atlantic for more than 20 years — she took the Blue Riband in 1909 and no liner could beat her until 1929.
 fact=sister ship of the Lusitania, whose torpedoing in 1915 helped draw America into the First World War.
 fact=her revolutionary steam turbines could drive her past 26 knots in 1907 — as fast as many warships of her day.
@@ -94,6 +104,8 @@ fact=her quadruple screws were driven by direct-acting steam turbines, cutting-e
 
 [oceanic.mp3]
 name=the RMS Oceanic
+line=White Star Line
+fate=Wrecked 1914 off Scotland
 fact=White Star's "Queen of the Seas" — the first ship ever to exceed Brunel's giant Great Eastern in length.
 fact=built on the philosophy of comfort over speed — the same philosophy White Star would carry right through to the Titanic era.
 fact=among her officers was Charles Lightoller, later the most senior officer to survive the sinking of the Titanic.
@@ -107,6 +119,8 @@ fact=she worked the express mail route to New York until war cut her career shor
 
 [celtic.mp3]
 name=the RMS Celtic
+line=White Star Line
+fate=Ran aground 1928, broken up where she lay
 fact=the first of White Star's "Big Four", and the first ship to surpass the Great Eastern in tonnage — making her briefly the largest ship in the world in 1901.
 fact=built for steadiness and comfort rather than speed — White Star bet that emigrants and millionaires alike would trade a fast crossing for a smooth one, and won.
 fact=a WWI survivor twice over — she struck a mine in 1917 and was torpedoed in 1918, and lived through both.
@@ -120,6 +134,8 @@ fact=her fellow "Big Four" giants were the Cedric, Baltic, and Adriatic, the las
 
 [georgic.mp3]
 name=the MV Georgic
+line=White Star Line
+fate=Scrapped 1956
 fact=the very last ship ever built for the White Star Line.
 fact=left a burnt-out, half-sunken wreck by German bombers in Egypt in 1941 — then raised, towed thousands of miles, completely rebuilt, and returned to sea. One of the great comeback stories.
 fact=a diesel motor liner and sister ship of the MV Britannic, the pair being White Star's final two ships.
@@ -133,6 +149,8 @@ fact=her curved forward superstructure and two squat funnels gave her a distinct
 
 [queen mary.mp3]
 name=the RMS Queen Mary
+line=Cunard Line
+fate=Hotel and museum ship, Long Beach
 fact=she took the Blue Riband at over 30 knots in 1938 and held it for 14 years, until the SS United States finally took it from her.
 fact=as the wartime "Grey Ghost" she once carried 16,683 people in a single crossing — still the record for the most human beings ever aboard one floating vessel.
 fact=Hitler offered $250,000 and an Iron Cross to any U-boat captain who could sink her. None ever caught her.
@@ -146,6 +164,8 @@ fact=her top speed of over 30 knots was fast enough that she sailed alone in the
 
 [queen elizabeth.mp3]
 name=the RMS Queen Elizabeth
+line=Cunard Line
+fate=Burned and capsized at Hong Kong, 1972
 fact=the largest passenger ship ever built — a title she held for an astonishing 56 years, until 1996.
 fact=her maiden voyage was a wartime secret — in March 1940 she slipped out of the Clyde painted battleship grey and dashed across the Atlantic to New York before the Luftwaffe knew she was gone.
 fact=together with the Queen Mary she ferried entire divisions of Allied troops across the Atlantic during WWII.
@@ -160,6 +180,8 @@ fact=her burnt-out hull in Hong Kong harbour was so vast it took years to clear 
 
 [qe2 2.mp3|QE2horn.mp3]
 name=the QE2
+line=Cunard Line
+fate=Floating hotel, Dubai
 fact=she sailed farther than any ship in history — nearly six million miles across 39 years of service.
 fact=requisitioned for the Falklands War in 1982, she carried 3,000 British troops to the South Atlantic.
 fact=in 1995 she met a rogue wave estimated at 90 feet from Hurricane Luis — her captain said it looked like the white cliffs of Dover coming out of the dark.
@@ -174,6 +196,8 @@ fact=in nearly 40 years she completed more than 800 Atlantic crossings and 25 wo
 [qm2.mp3|qm2 3.mp3|queen mary 2 2.mp3]
 name=the Queen Mary 2
 mmsi=310627000
+line=Cunard Line
+fate=In service
 fact=the largest ocean liner ever built — and today, the only true ocean liner left in service anywhere in the world.
 fact=one of the whistles you just heard is one of the Queen Mary's original 1930s steam whistles, on loan from Long Beach and converted to run on air — the actual voice of the 1936 liner, still working the Atlantic.
 fact=she has the only planetarium at sea — and kennels featuring a New York fire hydrant and a Liverpool lamppost, so the dogs feel at home in both ports.
@@ -188,6 +212,8 @@ fact=she keeps alive the last regular scheduled ocean-liner service in the world
 [mv queen elizabeth.mp3]
 name=the MS Queen Elizabeth
 mmsi=310625000
+line=Cunard Line
+fate=In service
 fact=the third Cunard ship to bear the name, christened by Queen Elizabeth II herself in 2010.
 fact=her interiors are a floating tribute to the 1930s art deco glamour of the original Queen Elizabeth.
 fact=her grand lobby features a two-and-a-half storey art deco marquetry panel of her 1938 namesake.
@@ -202,6 +228,8 @@ fact=she flies the Cunard house flag, and by tradition passengers still dress fo
 [queen victoria.mp3]
 name=the MS Queen Victoria
 mmsi=310624000
+line=Cunard Line
+fate=In service
 fact=at her 2007 naming ceremony the champagne bottle famously refused to break against her hull — an omen, superstitious sailors said.
 fact=she carries a two-storey library with a spiral staircase and thousands of books — one of the largest libraries afloat.
 fact=her Royal Court Theatre was the first at sea to offer private boxes, just like a London theatre.
@@ -215,6 +243,8 @@ fact=she sails alongside her Cunard fleetmates Queen Mary 2, Queen Elizabeth, an
 
 [horn ssus.mp3]
 name=the SS United States
+line=United States Lines
+fate=Retired 1969; awaiting sinking as an artificial reef
 fact=still the fastest ocean liner in history — her 1952 maiden voyage record of 3 days and 10 hours across the Atlantic has never been broken.
 fact=her true top speed was a Cold War secret for decades. She topped 38 knots in trials — and could reportedly do 20 knots in reverse.
 fact=built with almost no wood aboard for fireproofing — famously, the exceptions were the butcher's block and the pianos.
@@ -228,6 +258,8 @@ fact=no liner has ever beaten the eastbound speed record she set on her maiden v
 
 [ss america.mp3]
 name=the SS America
+line=United States Lines
+fate=Wrecked 1994 in the Canary Islands
 fact=the pride of the American merchant fleet when she launched in 1940 — designed by William Francis Gibbs, the same man who later created the SS United States.
 fact=she served through WWII as the troopship USS West Point, carrying hundreds of thousands of service members.
 fact=she later sailed as the emigrant liner Australis, carrying thousands of new settlers on the long run to Australia.
@@ -242,6 +274,8 @@ fact=fittings and lifeboats salvaged from her wreck ended up scattered among col
 [ARTHUR M ANDERSON.mp3]
 name=the Arthur M. Anderson
 mmsi=366972020
+line=Great Lakes Fleet
+fate=In service
 fact=the last ship to communicate with the Edmund Fitzgerald before she sank on November 10, 1975. The Fitzgerald's final words to her were, "We are holding our own."
 fact=when the ore freighter Edmund Fitzgerald vanished from radar and sank in the great 1975 storm, she turned back into 25-foot seas to search, the first vessel on the scene.
 fact=launched in 1952 and still on the Great Lakes registry more than seven decades later.
@@ -255,6 +289,8 @@ fact=at 767 feet after her 1975 stretching, she runs longer than two football fi
 
 [astoria.mp3]
 name=the MV Astoria
+line=Swedish American Line
+fate=Scrapped 2025
 fact=she began life in 1948 as the Swedish liner Stockholm — the ship that rammed and sank the Andrea Doria off Nantucket in 1956.
 fact=her ice-strengthened bow, built for Scandinavian winters, is why she survived the Andrea Doria collision while the far bigger Italian liner went down.
 fact=when she retired in 2020 she was the world's oldest ocean-going cruise ship, after 72 years of service.
@@ -269,6 +305,8 @@ fact=her ice-strengthened Baltic bow is what let her crumple the Andrea Doria's 
 [ORIANA.mp3]
 name=the MV Oriana
 mmsi=310529000
+line=P&O Cruises
+fate=Sailing today as Piano Land
 fact=the first cruise ship ever designed and built specifically for British passengers.
 fact=named by Queen Elizabeth II at Southampton in 1995.
 fact=P&O's flagship for years, built around a four-deck atrium with a soaring waterfall.
@@ -284,6 +322,8 @@ fact=she took her name from an earlier Oriana, the 1960 Orient Line liner also o
 [Norwegian Bliss Horn.mp3]
 name=the Norwegian Bliss
 mmsi=311000710
+line=Norwegian Cruise Line
+fate=In service
 fact=custom-built in 2018 for Alaska cruising, with a vast 180-degree observation lounge made for glacier watching.
 fact=she carries a two-level electric go-kart track on her top deck — nearly a thousand feet of racing, at sea.
 fact=the whales and marine life on her hull were painted by the ocean artist Wyland.
@@ -298,6 +338,8 @@ fact=built in Germany, she cost well over a billion dollars to construct.
 [adventure of the seas.mp3]
 name=the Adventure of the Seas
 mmsi=311263000
+line=Royal Caribbean
+fate=In service
 fact=she carries a full ice-skating rink, with cast ice shows, in the middle of the Caribbean.
 fact=her Royal Promenade is an indoor street of shops and pubs longer than a football field, running down her spine.
 fact=when her Voyager class debuted, they were the largest passenger ships on Earth.
@@ -312,6 +354,8 @@ fact=a major refit added new water slides and dining, keeping her popular well p
 [navigator of the seas.mp3]
 name=the Navigator of the Seas
 mmsi=311478000
+line=Royal Caribbean
+fate=In service
 fact=the last of Royal Caribbean's five Voyager-class ships, delivered in 2002.
 fact=the ship that pioneered "virtual balconies" — interior cabins with floor-to-ceiling live views of the sea.
 fact=after her 2019 refit she carried The Blaster, the longest waterslide at sea at the time.
@@ -326,6 +370,8 @@ fact=she was built in Finland, the biggest of the five Voyager-class sisters.
 [ovation of the seas.mp3]
 name=the Ovation of the Seas
 mmsi=311000397
+line=Royal Caribbean
+fate=In service
 fact=her North Star observation capsule lifts guests 300 feet above the ocean — the highest viewpoint on any cruise ship.
 fact=you can literally skydive at sea aboard her, in the RipCord by iFLY wind tunnel.
 fact=the bartenders at her Bionic Bar are robots. Actual robot arms. Making your drink.
@@ -340,6 +386,8 @@ fact=her hull was built in Germany, the third of Royal Caribbean's Quantum-class
 [DESTINY GO THE DISTANCE.mp3]
 name=the Disney Destiny, singing "Go the Distance" from Hercules
 mmsi=311001540
+line=Disney Cruise Line
+fate=In service
 fact=her horn doesn't play recordings — it's a real musical instrument that can sound 18 notes across two chords, played live like a giant brass section.
 fact=Disney's first "Heroes and Villains" themed ship — a Black Panther statue guards her lobby and Spider-Man clings to her stern.
 fact=one of the newest ships afloat — she set sail on her maiden voyage from Fort Lauderdale on November 20, 2025.
@@ -354,6 +402,8 @@ fact=a Wish-class ship of around 144,000 gross tons, the third of her class.
 [DESTINY HAKUNA MATATA.mp3]
 name=the Disney Destiny, singing "Hakuna Matata" from The Lion King
 mmsi=311001540
+line=Disney Cruise Line
+fate=In service
 fact=her horn doesn't play recordings — it's a real musical instrument that can sound 18 notes across two chords, played live like a giant brass section.
 fact=Disney's first "Heroes and Villains" themed ship — a Black Panther statue guards her lobby and Spider-Man clings to her stern.
 fact=one of the newest ships afloat — she set sail on her maiden voyage from Fort Lauderdale on November 20, 2025.
@@ -368,6 +418,8 @@ fact=a Wish-class ship of around 144,000 gross tons, the third of her class.
 [DESTINY CRUELLA.mp3]
 name=the Disney Destiny, singing "Cruella De Vil" from 101 Dalmatians
 mmsi=311001540
+line=Disney Cruise Line
+fate=In service
 fact=her horn doesn't play recordings — it's a real musical instrument that can sound 18 notes across two chords, played live like a giant brass section.
 fact=Disney's first "Heroes and Villains" themed ship — a Black Panther statue guards her lobby and Spider-Man clings to her stern.
 fact=one of the newest ships afloat — she set sail on her maiden voyage from Fort Lauderdale on November 20, 2025.
@@ -381,6 +433,7 @@ fact=a Wish-class ship of around 144,000 gross tons, the third of her class.
 
 [do-i-make-you-horny-baby.mp3]
 name=Austin Powers
+fate=Not a ship
 msg=🕺 That's no ship... that was Austin Powers, baby! The rarest horn in the rotation. Behave yourself, chat.
 msg=🕺 International man of mystery detected! No ship facts this time — just pure, uncut mojo.
 msg=🕺 GROOVY, baby! You found the wildcard horn. The only vessel here is a man in a velvet suit.
@@ -389,6 +442,8 @@ msg=🕺 Not a ship. Not even a boat. Just Austin Powers asking chat the importa
 
 [rms lusitania.mp3]
 name=the RMS Lusitania
+line=Cunard Line
+fate=Torpedoed and sunk 1915
 fact=torpedoed by German submarine U-20 off the Old Head of Kinsale on May 7, 1915 — she sank in just 18 minutes, and 1,198 people died.
 fact=when a German U-boat torpedoed her in 1915, 128 of the dead were Americans, and the outrage helped push the United States toward the First World War.
 fact=sister of the Mauretania — in 1907 she became the first ship ever to cross the Atlantic in under five days.
@@ -402,6 +457,8 @@ fact=her wreck lies about 90 metres down off the Old Head of Kinsale, still ofte
 
 [andrea doria.mp3]
 name=the SS Andrea Doria
+line=Italian Line
+fate=Sank 1956 after a collision off Nantucket
 fact=Italy's postwar flagship and a floating art gallery — widely called the most beautiful liner of the 1950s.
 fact=the ship that rammed her in the fog off Nantucket in 1956 is also in this soundboard — the Swedish liner Stockholm, whose horn lives here under her later name, the Astoria.
 fact=after another liner rammed her off Nantucket in 1956, she stayed upright for eleven hours, long enough for one of history's great sea rescues: 1,660 people saved, 46 lost.
@@ -416,6 +473,8 @@ fact=her sinking was among the first great sea disasters shown on live televisio
 [Aidaperla.mp3]
 name=the AIDAperla
 mmsi=247385300
+line=AIDA Cruises
+fate=In service
 fact=one of Germany's famous "Kussmund" ships — her bow wears AIDA's trademark giant red lips and smiling eyes.
 fact=built by Mitsubishi in Nagasaki, Japan — a contract that ran so catastrophically over budget that the shipyard gave up building big cruise ships altogether.
 fact=christened in Palma de Mallorca on June 30, 2017 by German supermodel Lena Gercke, with fireworks over the old town.
@@ -430,6 +489,8 @@ fact=she sails the Mediterranean, the Canary Islands, and northern Europe as the
 [queen anne.mp3]
 name=the MS Queen Anne
 mmsi=310835000
+line=Cunard Line
+fate=In service
 fact=the 249th ship to carry the Cunard name, and the first new Cunarder in 14 years when she debuted in May 2024.
 fact=her godparent isn't a person — it's the entire city of Liverpool, Cunard's birthplace, represented at her naming by five Liverpudlian women including Melanie C of the Spice Girls.
 fact=Andrea Bocelli sang "Time to Say Goodbye" at her Liverpool naming ceremony in June 2024.
@@ -444,6 +505,8 @@ fact=Tyler was aboard Queen Mary 2 in 2017, on a New York to Québec City crossi
 
 [ss nomadic.mp3]
 name=the SS Nomadic
+line=White Star Line
+fate=Preserved in Belfast
 fact=Titanic's tender — built at Harland & Wolff in 1911 alongside Titanic and Olympic, to ferry their passengers out from Cherbourg's too-shallow harbour.
 fact=on April 10, 1912 she carried Titanic's first-class passengers out to the waiting liner, among them John Jacob Astor, the richest man aboard.
 fact=the last White Star Line vessel left afloat anywhere in the world.
@@ -457,6 +520,8 @@ fact=her restoration meant rebuilding her funnel, decks, and fittings almost fro
 
 [normandie.mp3]
 name=the SS Normandie
+line=French Line
+fate=Burned 1942, scrapped 1946
 fact=France's Art Deco masterpiece — her first-class dining room was longer than the Hall of Mirrors at Versailles and glowed with towers of Lalique glass.
 fact=she took the Blue Riband on her 1935 maiden voyage and spent the rest of the decade trading it back and forth with the Queen Mary.
 fact=her turbo-electric drive and radical hull were decades ahead of their time — many historians call her the greatest ocean liner ever built.
@@ -470,6 +535,8 @@ fact=her capsized hulk was righted at enormous cost in 1943, then quietly scrapp
 
 [aquitania.mp3]
 name=the RMS Aquitania
+line=Cunard Line
+fate=Scrapped 1950
 fact="The Ship Beautiful" — the last four-funnel ocean liner ever built.
 fact=the only major liner to serve in both World Wars — trooper and hospital ship in the first, trooper again in the second.
 fact=she sailed for 36 years and carried some 1.2 million passengers — one of the longest careers of any express liner in history.
@@ -483,6 +550,8 @@ fact=she carried tens of thousands of war brides and troops home across the Atla
 
 [ss norway.mp3]
 name=the SS Norway
+line=Norwegian Caribbean Line
+fate=Scrapped 2008 at Alang
 fact=born in 1962 as the SS France — the longest passenger ship ever built, a record she held for more than 40 years.
 fact=when France cut her subsidy in 1974, her own crew seized the ship and blockaded Le Havre harbour in protest — a national scandal.
 fact=reborn in 1980 as the SS Norway, she became the Caribbean's first true mega-cruise ship and proved the giants had a second life.
@@ -496,6 +565,8 @@ fact=her passenger-ship length record stood for over 40 years, until Cunard's Qu
 
 [ss canberra.mp3]
 name=the SS Canberra
+line=P&O
+fate=Scrapped 1997
 fact=P&O's "Great White Whale" — her radical 1961 design pushed the engines aft and gave her the lines of a giant yacht.
 fact=built at Harland & Wolff in Belfast — the biggest liner from Titanic's shipyard since the White Star days.
 fact=requisitioned for the Falklands War in 1982, she anchored in "Bomb Alley" at San Carlos under Argentine air attack — and came home without a scratch to a hero's welcome.
@@ -510,6 +581,8 @@ fact=fans campaigned to save her as a museum, but she was sold to the breakers i
 [Disney Wish – When You Wish Upon A Star Horn.mp3]
 name=the Disney Wish, singing "When You Wish Upon a Star"
 mmsi=311001098
+line=Disney Cruise Line
+fate=In service
 fact=the melody you just heard is the Disney fleet's signature — every Disney ship's horn sings "When You Wish Upon a Star."
 fact=instead of one celebrity godmother, she was christened in 2022 with Make-A-Wish children as her "godchildren" — a first in maritime tradition.
 fact=Disney's first LNG-powered ship and the first of the Wish class, which the Destiny in this soundboard belongs to as well.
@@ -524,6 +597,8 @@ fact=she was built at the Meyer Werft yard in Germany, like her Wish-class siste
 [icon of the seas.mp3]
 name=the Icon of the Seas
 mmsi=311001178
+line=Royal Caribbean
+fate=In service
 fact=one of the two largest cruise ships ever built — she shares the crown with her 2025 sister Star of the Seas at nearly 250,000 gross tons, over five times the size of Titanic.
 fact=she sails from Miami year-round — if the cruise cam ever shows you an absurdly large ship, odds are it's her.
 fact=her Category 6 waterpark is the largest at sea, with six record-setting waterslides.
@@ -538,6 +613,8 @@ fact=her 2024 debut set records for the most cruises booked before a ship had ev
 [odyssey of the seas.mp3]
 name=the Odyssey of the Seas
 mmsi=311000912
+line=Royal Caribbean
+fate=In service
 fact=a Quantum Ultra-class ship from 2021, sister to the Ovation in this soundboard.
 fact=her North Star capsule lifts guests 300 feet above the waves — a jewel of glass on the end of a giant arm.
 fact=you can skydive without a plane in her RipCord by iFLY wind tunnel, or ride bumper cars in the SeaPlex.
@@ -552,6 +629,8 @@ fact=her glass-walled cabins and interior "virtual balconies" give even inside r
 [explorer of the seas.mp3]
 name=the Explorer of the Seas
 mmsi=311316728
+line=Royal Caribbean
+fate=In service
 fact=the third Voyager-class ship, launched in 2000 — sister to the Adventure and Navigator in this soundboard.
 fact=she once carried a full ocean and atmospheric research lab, run with the University of Miami — a working science station at sea.
 fact=an indoor Royal Promenade runs the length of her spine, with an ice rink and a rock-climbing wall aboard.
@@ -566,6 +645,8 @@ fact=across her career she has cruised from the Caribbean and Mediterranean as f
 [ariva.mp3]
 name=the Arvia
 mmsi=310856000
+line=P&O Cruises
+fate=In service
 fact=P&O Cruises' largest and newest ship — around 185,000 gross tons, sister to the Iona.
 fact=built for endless summer, she has a retractable glass SkyDome roof over the pool so British holidaymakers stay warm whatever the weather.
 fact=partly powered by LNG, one of the greenest ships in the British fleet.
@@ -580,6 +661,8 @@ fact=her sister ship Iona is nearly identical, the pair being P&O's biggest ship
 [majestic princess plays love boat theme.mp3]
 name=the Majestic Princess
 mmsi=310865000
+line=Princess Cruises
+fate=In service
 fact=that tune on her horn is "The Love Boat" theme — the Princess fleet's signature serenade as she sails away.
 fact=Princess ships were the stars of the 1970s TV show The Love Boat, so the horn is a salute to her own Hollywood fame.
 fact=a Royal-class ship built in Italy in 2017, she was the first Princess ship designed specially for the Chinese market.
@@ -594,6 +677,8 @@ fact=she now sails Alaska in summer and Australia in the southern season, serena
 [carnival firenze.mp3]
 name=the Carnival Firenze
 mmsi=352003546
+line=Carnival Cruise Line
+fate=In service
 fact=born in 2020 as the Costa Firenze, she joined Carnival Cruise Line in 2024 for their "Carnival Fun Italian Style."
 fact=named for Firenze, the Italian city of Florence, and themed like a grand Renaissance city, frescoes and all.
 fact=she sails from Long Beach, California, moored just around the bay from the retired original Queen Mary.
@@ -607,6 +692,8 @@ fact=she cruises to the Mexican Riviera and Baja from Long Beach, California.
 
 [rms adriatic.mp3]
 name=the RMS Adriatic
+line=White Star Line
+fate=Scrapped 1935
 fact=the last of White Star's "Big Four" — the Celtic, also in this soundboard, was the first of that famous quartet.
 fact=the first ocean liner in the world to carry an indoor swimming pool and a Turkish bath.
 fact=launched at Harland & Wolff in 1906 on the very same day as Cunard's record-breaking Mauretania — also in this soundboard.
@@ -620,6 +707,8 @@ fact=she served as a troopship in the First World War before returning to the At
 
 [liberty belle.mp3]
 name=the Liberty Belle riverboat at Walt Disney World
+line=Walt Disney World
+fate=Retired July 2025
 fact=not an ocean ship at all, but the steam sternwheeler that cruised the Rivers of America in the Magic Kingdom.
 fact=a genuine steamboat: she raised her own steam to turn her paddlewheel, even while riding a hidden guide rail beneath the Magic Kingdom's river.
 fact=she first cruised the Magic Kingdom in 1973 as the Richard F. Irvine, took the name Liberty Belle in 1996, and ran for over 50 years.
@@ -634,6 +723,8 @@ fact=guests rode her for free as a relaxing, shady break from the Magic Kingdom'
 [Disney adventure When u wish upon a star horn.mp3]
 name=the Disney Adventure, singing "When You Wish Upon a Star"
 mmsi=311000934
+line=Disney Cruise Line
+fate=In service
 fact=the largest Disney cruise ship ever built, around 208,000 gross tons, roughly half again the size of the Disney Wish.
 fact=Disney's first ship ever based in Asia, sailing short 3- and 4-night cruises round-trip from Singapore.
 fact=she started life as the Global Dream for another cruise line, and Disney bought the half-finished hull after that company went bankrupt.
@@ -648,6 +739,8 @@ fact=she carries roughly 6,000 guests, more than any Disney ship before her.
 [scarlet lady.mp3]
 name=the Scarlet Lady
 mmsi=311000807
+line=Virgin Voyages
+fate=In service
 fact=Richard Branson's Virgin Voyages built her as their very first ship, an adults-only cruise for guests 18 and over.
 fact=she has no main dining room and no buffet, just over twenty restaurants, all included in the fare.
 fact=delivered in early 2020, her debut was held back nearly two years by the COVID pandemic.
@@ -661,6 +754,8 @@ fact=Richard Branson himself has been known to turn up and party aboard his Virg
 
 [MS Costa Concordia horn.mp3]
 name=the Costa Concordia
+line=Costa Crociere
+fate=Wrecked 2012, scrapped
 fact=on January 13, 2012 she struck rocks off the Italian island of Giglio and capsized, a disaster that claimed 32 lives.
 fact=the night she capsized off the Tuscan coast in 2012, more than 4,200 people were pulled from her in a chaotic evacuation.
 fact=her captain had steered her close to shore in a "salute" to the island, and was later convicted of manslaughter and abandoning ship.
@@ -674,6 +769,7 @@ fact=her loss led to tighter cruise-ship evacuation drills and safety rules acro
 
 [SS ANNE POKEMON.mp3]
 name=the S.S. Anne, from Pokémon Red and Blue
+fate=Fictional — Pokémon Red and Blue
 fact=unlike every other horn here, she never sailed a real sea — she's the cruise liner docked at Vermilion City in Pokémon Red, Blue, and Yellow.
 fact=after she sails away, a lone pickup truck sits by the empty dock, and a legendary 1990s rumor swore the mythical Mew was hidden underneath it.
 fact=the Mew-under-the-truck rumor was pure playground myth: you can surf over to the truck, but poking around it does absolutely nothing.
@@ -687,6 +783,8 @@ fact=in Japanese she's the "St. Anne," styled after the grand real-world ocean l
 
 [queen of bermuda.mp3]
 name=the Queen of Bermuda
+line=Furness Bermuda Line
+fate=Scrapped 1966
 fact=one of the Furness Bermuda Line's two "millionaires' ships," she carried wealthy New Yorkers down to Bermuda from 1933.
 fact=she ran the New York to Bermuda crossing in just 40 hours, leaving her passengers four days on the island before sailing home.
 fact=built at Vickers-Armstrong on the River Tyne in England, she was a graceful three-funnelled liner.
@@ -700,6 +798,8 @@ fact=she was retired and scrapped in 1966, closing the golden age of the New Yor
 
 [monarch of bermuda.mp3]
 name=the Monarch of Bermuda
+line=Furness Bermuda Line
+fate=Scrapped 1966 as the Arkadia
 fact=she was the first of the Furness Bermuda Line's two "millionaires' ships," carrying wealthy New Yorkers to Bermuda from 1931.
 fact=like her near-sister the Queen of Bermuda, she made the New York-to-Bermuda crossing in about 40 hours.
 fact=built at Vickers-Armstrong on the River Tyne, she was a glamorous three-funnelled luxury liner.
@@ -713,6 +813,8 @@ fact=sold to the Greek Line in 1958 and renamed Arkadia, she sailed on until she
 
 [ms sea venture.mp3]
 name=the MS Sea Venture
+line=Princess Cruises
+fate=Scrapped 2013
 fact=she began life in 1971 as the Norwegian MS Sea Venture, before real fame found her under a different name.
 fact=in April 1974 she pulled off one of the great modern sea rescues, saving all 1,650 passengers from the crippled QE2.
 fact=she answered the Mayday of the QE2, also in this soundboard, when the great liner lost every scrap of power 250 miles off Bermuda in 1974.
@@ -727,6 +829,8 @@ fact=renamed simply Pacific in her final years, she was sold for scrap in 2013.
 [MS Nieuw Statendam .mp3]
 name=the MS Nieuw Statendam
 mmsi=244140580
+line=Holland America Line
+fate=In service
 fact=she's a Holland America Line Pinnacle-class ship, delivered in 2018.
 fact=her interiors are a love letter to music, with a Rolling Stone Rock Room and a B.B. King's Blues Club aboard.
 fact=her two-deck World Stage theatre is wrapped in a 270-degree LED screen for immersive shows.
@@ -741,6 +845,8 @@ fact=she splits her year between Caribbean winters and European or Alaskan summe
 [europa 2.mp3]
 name=the MS Europa 2
 mmsi=229378000
+line=Hapag-Lloyd Cruises
+fate=In service
 fact=she is Hapag-Lloyd's flagship, a German luxury ship launched in 2013 and repeatedly rated among the very best in the world.
 fact=she's all-suite and intimate, carrying only around 500 guests in the space many ships give to thousands.
 fact=the respected Berlitz cruise guide has given her one of the highest ratings it has ever awarded a ship.
@@ -755,6 +861,8 @@ fact=Hapag-Lloyd is a historic German shipping line whose roots reach back to th
 [insignia.mp3]
 name=the MS Insignia
 mmsi=538001663
+line=Oceania Cruises
+fate=In service
 fact=she's one of Oceania Cruises' intimate "R-class" ships, carrying around 670 guests.
 fact=she began life in 1998 as the R One for the short-lived Renaissance Cruises.
 fact=when Renaissance collapsed in 2001, her fleet of near-identical "R" ships scattered to cruise lines around the world.
@@ -769,6 +877,8 @@ fact=a major refit refreshed her interiors and kept her feeling current well pas
 [riviera.mp3]
 name=the MS Riviera
 mmsi=538004353
+line=Oceania Cruises
+fate=In service
 fact=she's one of Oceania Cruises' two larger "Oceania-class" ships, launched in 2012.
 fact=she carries around 1,250 guests, still small enough for Oceania's intimate, food-focused style.
 fact=the legendary chef Jacques Pépin is Oceania's culinary director, and his touch runs through her kitchens.
@@ -783,6 +893,8 @@ fact=she ranges from the Caribbean and Mediterranean to far-flung world cruises.
 [rotterdam 7.mp3]
 name=the MS Rotterdam
 mmsi=245464000
+line=Holland America Line
+fate=In service
 fact=she's the seventh Holland America ship to carry the name Rotterdam, a lineage stretching back to 1872.
 fact=delivered in 2021, she's a Pinnacle-class ship and Holland America's flagship.
 fact=like her near-sisters she's music-themed, with a Rolling Stone Rock Room and a B.B. King's Blues Club.
@@ -797,6 +909,8 @@ fact=she sails a global program, from Caribbean winters to Norwegian fjords and 
 [islander margaritaville at sea.mp3]
 name=the Islander, of Margaritaville at Sea
 mmsi=311001063
+line=Margaritaville at Sea
+fate=In service
 fact=she's the larger ship of Jimmy Buffett's Margaritaville at Sea cruise line.
 fact=she began life in 2000 as the Costa Atlantica, sailing over 20 years for Italy's Costa Cruises.
 fact=Margaritaville bought her, gave her a massive refit, and relaunched her in 2024 around the laid-back beach lifestyle.
@@ -810,6 +924,8 @@ fact=she launched in 2024, the year after Jimmy Buffett's death, carrying his be
 
 [ss europa.mp3]
 name=the SS Europa
+line=Norddeutscher Lloyd
+fate=Scrapped 1963 as the Liberté
 fact=she was one of Germany's two great record-breaking liners of 1930, sister to the SS Bremen.
 fact=on her maiden voyage in 1930 she seized the Blue Riband, crossing the Atlantic at nearly 28 knots.
 fact=she and the Bremen were the fastest and most advanced steam-turbine liners of their day.
@@ -824,6 +940,8 @@ fact=laid up once the new SS France arrived, she was scrapped at La Spezia, Ital
 [grand princess.mp3]
 name=the Grand Princess
 mmsi=310327000
+line=Princess Cruises
+fate=In service
 fact=built by Fincantieri in Italy and entering service in 1998, she was the largest and most expensive passenger ship in the world at the time, topping 107,000 gross tons.
 fact=Hollywood legend Olivia de Havilland, a star of "Gone with the Wind," christened her as godmother on September 29, 1998.
 fact=her stern once carried the Skywalkers Nightclub, a spoiler-shaped disco perched about 150 feet above the water and nicknamed the "shopping-cart handle" for its odd silhouette.
@@ -837,6 +955,8 @@ fact=she's the lead ship of Princess Cruises' Grand class and sails the same lin
 
 [carnival destiny.mp3]
 name=the Carnival Destiny
+line=Carnival Cruise Line
+fate=Sailing today as Carnival Sunshine
 fact=the first passenger ship ever to top 100,000 gross tons, a milestone she reached at her 1996 debut.
 fact=she launched the age of the modern cruise "mega-ship," a template rivals copied for decades.
 fact=built in Italy by Fincantieri, she carried around 2,600 guests, enormous for her day.
@@ -851,6 +971,8 @@ fact=she still sails today as Carnival Sunshine, so the Destiny name now lives o
 [carnival jubilee.mp3]
 name=the Carnival Jubilee
 mmsi=311001390
+line=Carnival Cruise Line
+fate=In service
 fact=Carnival's third Excel-class ship and among its largest, entering service in December 2023.
 fact=at roughly 183,000 gross tons she carries more than 5,000 guests across 18 decks.
 fact=she is Galveston, Texas's permanent Carnival ship, sailing week-long western Caribbean cruises.
@@ -864,6 +986,8 @@ fact=she is a floating resort, with water parks, a comedy club, and bars scatter
 
 [nieuw amsterdam.mp3]
 name=the SS Nieuw Amsterdam
+line=Holland America Line
+fate=Scrapped 1974
 fact=Holland America's celebrated 1938 flagship, nicknamed "the Darling of the Dutch."
 fact=the second Holland America ship named for New Amsterdam, the Dutch colony that became New York.
 fact=at nearly 36,300 gross tons she was the largest ship ever built in the Netherlands.
@@ -877,6 +1001,8 @@ fact=worn out after 36 years, she was scrapped in Taiwan in 1974.
 
 [ms mikhail lermontov horn.mp3]
 name=the MS Mikhail Lermontov
+line=Baltic Shipping Company
+fate=Sank 1986 off New Zealand
 fact=a Soviet ocean liner built in 1972 at Wismar, East Germany, for the Baltic Shipping Company.
 fact=she was named after Mikhail Lermontov, the 19th-century Russian Romantic poet.
 fact=one of five Ivan Franko-class sisters built for Cold War-era Soviet passenger service.
@@ -890,6 +1016,8 @@ fact=she is one of the largest intact, diveable shipwrecks in the world, a dive 
 
 [Horn of the N⧸S Savannah.mp3]
 name=the NS Savannah
+line=States Marine Lines
+fate=Museum ship, Baltimore
 fact=the world's first nuclear-powered merchant ship, launched in 1959.
 fact=she was built for President Eisenhower's Atoms for Peace program to prove nuclear power could be peaceful.
 fact=First Lady Mamie Eisenhower christened her, and her sleek, yacht-like lines were built to impress.
@@ -903,6 +1031,8 @@ fact=today she is a National Historic Landmark, berthed as a museum ship in Balt
 
 [mv funchal.mp3]
 name=the MV Funchal
+line=Portuscale Cruises
+fate=Moored at Lisbon
 fact=a classic Portuguese liner built in 1961 in Helsingør, Denmark, for the run to Madeira.
 fact=she took her name from Funchal, the capital of the Portuguese island of Madeira.
 fact=for years she linked mainland Portugal with Madeira and the Azores, carrying mail, cargo, and passengers.
@@ -916,6 +1046,8 @@ fact=she rests today at a Lisbon quay, a rare survivor of the early-1960s liner 
 
 [uss potomac.mp3]
 name=the USS Potomac
+line=US Navy
+fate=Museum ship, Oakland
 fact=Franklin D. Roosevelt's presidential yacht from 1936 to 1945, nicknamed "the Floating White House."
 fact=she began life in 1934 as the Coast Guard cutter Electra, chasing rum-runners before her promotion.
 fact=at just 165 feet she was modest for a head of state, but FDR loved her for exactly that.
@@ -929,6 +1061,8 @@ fact=restored and now berthed at Jack London Square in Oakland, California, she 
 
 [ss rotterdam 5.mp3]
 name=the SS Rotterdam
+line=Holland America Line
+fate=Hotel and museum ship, Rotterdam
 fact=the fifth Holland America ship to carry the name, launched by Queen Juliana in 1958 and known as "the Grande Dame."
 fact=she broke with tradition by having no central funnel, venting instead through two slender uptakes set well aft.
 fact=venting her smoke through twin uptakes set aft freed her midships for public rooms and gave her one of the most modern profiles of her day.
@@ -942,6 +1076,8 @@ fact=saved from the scrappers, she has been moored in her home city of Rotterdam
 
 [ss southern cross.mp3]
 name=the SS Southern Cross
+line=Shaw Savill Line
+fate=Scrapped 2003
 fact=built by Harland and Wolff in Belfast in 1955 for Shaw Savill's round-the-world service.
 fact=she was the first big liner to put her engines and funnel right aft instead of amidships, a radical idea at the time.
 fact=putting the engines aft freed the calm midships for cabins and lounges, and nearly every cruise ship since has copied the idea.
@@ -955,6 +1091,8 @@ fact=she later sailed as Calypso, Azure Seas and OceanBreeze before being scrapp
 
 [imperator.mp3]
 name=the SS Imperator
+line=Hamburg America Line
+fate=Scrapped 1946 as the Berengaria
 fact=when she entered service in 1913 she was the largest ship in the world, taking the crown from White Star's Olympic.
 fact=she was the first of Hamburg America's giant trio, followed by the Vaterland and the Bismarck.
 fact=a huge bronze eagle clutching a globe was mounted on her bow, its motto reading "My field is the world."
@@ -968,6 +1106,8 @@ fact=plagued by fires in her old age, she was withdrawn in 1938 and scrapped by 
 
 [ss rex.mp3]
 name=the SS Rex
+line=Italian Line
+fate=Bombed and sunk 1944, scrapped 1950
 fact=the pride of Italy, launched in 1931 and entering service on the Genoa to New York run in 1932.
 fact=in August 1933 she seized the westbound Blue Riband, crossing the Atlantic at an average of 28.92 knots.
 fact=she was the only Italian liner ever to hold the Blue Riband, and she kept it until 1935.
@@ -982,6 +1122,8 @@ fact=she burned for four days, rolled onto her side in shallow water, and was br
 [celebrity edge.mp3]
 name=the Celebrity Edge
 mmsi=248325000
+line=Celebrity Cruises
+fate=In service
 fact=the first of Celebrity's Edge class, debuting in late 2018 and reshaping how cruise ships look.
 fact=her signature is the Magic Carpet, a cantilevered platform the size of a tennis court that slides up and down her starboard side.
 fact=that 90-ton platform rides as high as 13 storeys above the sea, becoming a bar, a restaurant or a tender dock depending on the deck.
@@ -995,6 +1137,8 @@ fact=in 2021 she became the first cruise ship to sail from a US port after the i
 
 [cunard princess.mp3]
 name=the Cunard Princess
+line=Cunard Line
+fate=Scrapped 2022
 fact=ordered as the Cunard Conquest, she was completed in 1977 under the friendlier name Cunard Princess.
 fact=Princess Grace of Monaco, the film star Grace Kelly, christened her in New York in 1977.
 fact=she was built in Copenhagen by Burmeister and Wain, small at around 17,500 gross tons.
@@ -1009,6 +1153,8 @@ fact=after four years laid up in Greece she was beached at Aliaga, Turkey, and s
 [carnival elation.mp3]
 name=the Carnival Elation
 mmsi=355831000
+line=Carnival Cruise Line
+fate=In service
 fact=she made cruise industry history in 1998 as the first cruise ship ever fitted with Azipod propulsion.
 fact=Azipods are electric propulsion pods slung under the hull that swivel a full 360 degrees, so the ship steers by aiming its propellers.
 fact=those swivelling pods let her drop rudders, long shaft lines and stern thrusters, freeing space and burning less fuel.
@@ -1023,6 +1169,8 @@ fact=she sails year-round from Jacksonville, Florida, and shares the soundboard 
 [cma cgm notre dame.mp3]
 name=the CMA CGM Notre Dame
 mmsi=228499700
+line=CMA CGM
+fate=In service
 fact=the world's largest LNG-powered container ship, delivered in 2026 to French giant CMA CGM.
 fact=she is a working freighter, not a cruise ship, and one of the few cargo vessels on this soundboard.
 fact=at 400 meters she is longer than any cruise ship here, out-measuring even the Icon of the Seas.
@@ -1038,6 +1186,8 @@ fact=she joined this soundboard by special request from hearssay, who wanted a p
 [allure of the seas.mp3]
 name=the Allure of the Seas
 mmsi=311020700
+line=Royal Caribbean
+fate=In service
 fact=the second of Royal Caribbean's Oasis-class giants, entering service in December 2010.
 fact=she measures 50 millimetres longer than her twin the Oasis of the Seas, about two inches, which technically crowned her the largest passenger ship ever built.
 fact=she and the Oasis of the Seas were built to identical plans, so that two-inch difference is one of the great quirks of modern shipbuilding.
@@ -1054,6 +1204,8 @@ fact=according to our friend Basil, her horn vibrates him real good.
 
 [Delta Queen.mp3]
 name=the Delta Queen
+line=Delta Queen Steamboat Company
+fate=Awaiting restoration at Kimmswick
 fact=a genuine steam-powered sternwheeler, built in 1926 and entering service in June 1927.
 fact=she and her identical twin the Delta King cost over a million dollars each, the most lavish river steamboats ever built.
 fact=she began life in California, running overnight between San Francisco and Sacramento rather than on the Mississippi.
@@ -1072,6 +1224,8 @@ fact=she is here by request of Gypsy_Darling, who asked for a proper Mississippi
 [cunard sea goddess 2.mp3]
 name=the Cunard Sea Goddess II
 mmsi=308311000
+line=Cunard Line
+fate=Sailing today as SeaDream II
 fact=she is the smallest ship Cunard ever operated, carrying just 110 guests against the 2,700 aboard the Queen Mary 2.
 fact=she was built in Helsinki by Wartsila and entered service in 1985 as plain Sea Goddess II.
 fact=at only 4,333 gross tons she is closer to a private yacht than to an ocean liner.
@@ -1086,6 +1240,8 @@ fact=her old Cunard fleetmate the Cunard Princess is also on this soundboard, an
 
 [michaelangelo.mp3]
 name=the SS Michelangelo
+line=Italian Line
+fate=Scrapped 1991
 fact=one of the last great Italian liners, built at Genoa and entering service in 1965 with her sister the Raffaello.
 fact=her funnels were unlike any others afloat, open lattice cages of pipework topped with a huge fin to throw the smoke clear of her decks.
 fact=her lattice funnels were mocked at the time but worked beautifully, and modern cruise ships still borrow the idea.
@@ -1099,6 +1255,8 @@ fact=she sails this soundboard alongside her countrymen the SS Rex and the SS An
 
 [ss leviathan.mp3]
 name=the SS Leviathan
+line=United States Lines
+fate=Scrapped 1938
 fact=she was launched in 1913 as the German liner Vaterland, one of the largest ships in the world.
 fact=she is the middle sister of Hamburg America's giant trio, between the Imperator on this soundboard and the Bismarck.
 fact=the First World War caught her in New York after less than a year of service, and she sat idle for nearly three years.
@@ -1112,6 +1270,8 @@ fact=the Depression finished her off, and after years laid up in New York she sa
 
 [hikawa maru.mp3]
 name=the Hikawa Maru
+line=NYK Line
+fate=Museum ship, Yokohama
 fact=a Japanese liner launched in 1929 for NYK Line, running from Japan to Seattle across the Pacific.
 fact=she is named after the Hikawa Shrine, and her art deco interiors were fitted out in French style.
 fact=Charlie Chaplin sailed aboard her in the 1930s, as did Jigoro Kano, the founder of judo.
@@ -1126,6 +1286,8 @@ fact=she is preserved today as a museum ship at Yamashita Park in Yokohama, and 
 [asuka ii.mp3]
 name=the Asuka II
 mmsi=432545000
+line=NYK Cruises
+fate=In service
 fact=she is the largest cruise ship in Japan, sailing for NYK Cruises under the Japanese flag.
 fact=she began life in 1990 as the Crystal Harmony, built by Mitsubishi at Nagasaki for Crystal Cruises.
 fact=NYK moved her to the Japanese domestic market in 2006 and renamed her Asuka II.
@@ -1139,6 +1301,8 @@ fact=she remains one of the few large cruise ships built and crewed to serve Jap
 
 [ss oriana.mp3]
 name=the SS Oriana
+line=Orient Line
+fate=Scrapped 2005
 fact=the 1960 Orient Line flagship, and not to be confused with the 1995 MV Oriana also on this soundboard.
 fact=she was built by Vickers-Armstrongs at Barrow-in-Furness and launched in November 1959.
 fact=at nearly 42,000 gross tons she was the largest passenger ship ever built in England at the time.
@@ -1154,6 +1318,7 @@ fact=a storm holed her at Dalian in June 2004 and left her listing, and she was 
 
 [Duck Yacht.mp3]
 name=the Duck Yacht, from Fortnite
+fate=Fictional — Fortnite
 fact=not a real ship at all, but a giant rubber duck that floats as a superyacht in Fortnite.
 fact=she is the vessel of Cluster, the humanoid rubber-duck character introduced in Fortnite Chapter 7 Season 3.
 fact=she is moored out in the archipelago at the south-western edge of the island, near the Cluster Coast landmark.
@@ -1164,3 +1329,20 @@ fact=follow that duck race to the finish and two cannons fire out some of the be
 fact=Cluster Coast nearby hides a secret Duck Vault, opened with a key carried by a suspicious duck in sunglasses.
 fact=she is the only vessel on this soundboard whose horn was designed by a games studio rather than a shipyard.
 fact=she shares this soundboard with the S.S. Anne from Pokémon, the only other vessel here that exists purely inside a game.
+
+[rms caronia.mp3]
+name=the RMS Caronia
+line=Cunard Line
+fate=Wrecked at Guam, 1974
+fact=Cunard's "Green Goddess," launched in 1947 and painted in four shades of green rather than the usual black.
+fact=that green livery was said to echo the Green Goddess trams running through Liverpool, Cunard's home city.
+fact=she was one of the first big liners built for luxury cruising rather than for scheduled Atlantic crossings.
+fact=at around 34,000 gross tons she was modest in size but extravagant in comfort, earning the nickname "the millionaires' yacht."
+fact=nearly every cabin had its own bathroom, close to unheard of when she entered service in 1948.
+fact=she spent her career on long, leisurely world cruises, with many guests booking the same suite year after year.
+fact=she carried one enormous funnel and a single mast, an unusually clean profile for a Cunarder of her day.
+fact=Cunard sold her in 1967, and she sailed on under new owners as the Columbia and then the Caribia.
+fact=laid up and unwanted in New York, she was finally sold to Taiwanese breakers and towed away in 1974.
+fact=off Guam that August her tug lost power in a tropical storm, and she was driven onto the breakwater at Apra Harbour and broke into three pieces.
+fact=her salvage was delayed because part of her wreck came to rest on a Korean War landing craft still loaded with munitions.
+fact=she sails this soundboard with her Cunard fleetmates from the QE2 to the little Cunard Sea Goddess II.
