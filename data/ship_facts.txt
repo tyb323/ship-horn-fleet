@@ -192,6 +192,7 @@ fact=built on the Clyde in 1969, she was the last of the great Atlantic liners a
 fact=she could carry about 1,700 passengers and cross the Atlantic in under five days.
 fact=originally steam-powered, she was re-engined with diesels in 1987 to keep her sailing.
 fact=in nearly 40 years she completed more than 800 Atlantic crossings and 25 world cruises.
+fact[qe2 2.mp3]=the blast you just heard is her own farewell to Quebec City, sounded as she pulled away from the city for the very last time.
 
 [qm2.mp3|qm2 3.mp3|queen mary 2 2.mp3]
 name=the Queen Mary 2
@@ -1114,8 +1115,8 @@ fact=she was the only Italian liner ever to hold the Blue Riband, and she kept i
 fact=she sold the "sunny southern route" to America, with open-air pools and lidos years ahead of her northern rivals.
 fact=she sailed with her running mate the Conte di Savoia as a showcase for Mussolini's Italy.
 fact=Federico Fellini put her at the heart of his film Amarcord, where villagers row out at night to watch her pass.
-fact=that Amarcord scene was pure invention, since the real Rex sailed from Genoa to New York and never worked the Adriatic.
-fact=after Amarcord came out, older residents of Rimini insisted they had been among the boats that rowed out to greet her in the film.
+fact=the famous scene in Fellini's Amarcord of villagers rowing out to greet her was pure invention, since she sailed Genoa to New York and never worked the Adriatic.
+fact=after Fellini's Amarcord reached cinemas, older residents of Rimini insisted they really had been among the little boats that rowed out to greet her.
 fact=on September 8, 1944 RAF aircraft hit her with cannon fire and over 120 rockets off the Istrian coast.
 fact=she burned for four days, rolled onto her side in shallow water, and was broken up where she lay in 1950.
 
@@ -1157,7 +1158,7 @@ line=Carnival Cruise Line
 fate=In service
 fact=she made cruise industry history in 1998 as the first cruise ship ever fitted with Azipod propulsion.
 fact=Azipods are electric propulsion pods slung under the hull that swivel a full 360 degrees, so the ship steers by aiming its propellers.
-fact=those swivelling pods let her drop rudders, long shaft lines and stern thrusters, freeing space and burning less fuel.
+fact=fitting Azipods let her do away with rudders, long shaft lines and stern thrusters, freeing up space and burning less fuel.
 fact=she carries two Azipod units of 14 megawatts each, and nearly every big cruise ship since has copied the idea.
 fact=she was built in Helsinki, Finland by Kvaerner Masa-Yards and floated out in January 1998.
 fact=her first cruise sailed in March 1998, and she was christened by Shari Arison.
@@ -1210,7 +1211,7 @@ fact=a genuine steam-powered sternwheeler, built in 1926 and entering service in
 fact=she and her identical twin the Delta King cost over a million dollars each, the most lavish river steamboats ever built.
 fact=she began life in California, running overnight between San Francisco and Sacramento rather than on the Mississippi.
 fact=in 1947 her new owner crated up her wooden superstructure and had her towed across the open ocean.
-fact=that 1947 ocean tow ran 5,261 miles down the Pacific coast, through the Panama Canal and up to New Orleans, taking 29 days.
+fact=her 1947 delivery under tow ran 5,261 miles down the Pacific coast, through the Panama Canal and up to New Orleans, taking 29 days.
 fact=she carries a steam calliope, the whistling steam organ whose notes carry for miles along the riverbank.
 fact=President Jimmy Carter spent a week aboard her in August 1979 while still in office, and the boat was nicknamed "Steamboat One."
 fact=President Jimmy Carter and his young daughter Amy took turns picking out tunes on her steam calliope during their week aboard in 1979.
@@ -1346,3 +1347,87 @@ fact=laid up and unwanted in New York, she was finally sold to Taiwanese breaker
 fact=off Guam that August her tug lost power in a tropical storm, and she was driven onto the breakwater at Apra Harbour and broke into three pieces.
 fact=her salvage was delayed because part of her wreck came to rest on a Korean War landing craft still loaded with munitions.
 fact=she sails this soundboard with her Cunard fleetmates from the QE2 to the little Cunard Sea Goddess II.
+
+[Norwegian Encore.mp3]
+name=the Norwegian Encore
+line=Norwegian Cruise Line
+fate=In service
+mmsi=311000879
+fact=she entered service in November 2019 as the fourth and last of Norwegian's Breakaway Plus class.
+fact=Kelly Clarkson christened her as godmother at Miami in November 2019.
+fact=at around 169,000 gross tons she carries close to 4,000 guests with a crew of about 2,100.
+fact=she was built by Meyer Werft at Papenburg in Germany, the same yard that produced the MV Oriana on this soundboard.
+fact=her top deck carries an 1,100-foot go-kart track, the longest ever built at sea.
+fact=part of that race track hangs out over the side of the hull, so drivers race with open ocean below them.
+fact=spectators in a covered viewing area can zap passing karts with laser beams to hand out turbo boosts.
+fact=she carries the Galaxy Pavilion, a virtual reality complex with simulators and immersive games.
+fact=her two-deck Observation Lounge wraps around the bow in glass, built for watching Alaskan glaciers slide past.
+fact=she staged a full-length production of the Broadway musical Kinky Boots at sea.
+fact=she spends her summers running Alaska out of Seattle and her winters in the Caribbean and Panama Canal.
+fact=she is the near-twin of the Norwegian Bliss, also on this soundboard, sharing the same class and glass-fronted lounge.
+
+[morro castle.mp3]
+name=the SS Morro Castle
+line=Ward Line
+fate=Burned 1934, scrapped
+fact=an American liner of 1930, built for the Ward Line's fast run between New York and Havana.
+fact=her Havana route made her a favourite party ship, sailing out of a country that had only just ended Prohibition.
+fact=on the night of September 7, 1934 her captain, Robert Willmott, died suddenly in his cabin of an apparent heart attack.
+fact=hours after losing her captain she caught fire off the New Jersey coast, in the small hours of September 8, 1934.
+fact=the fire began in a storage locker in her first-class writing room and had engulfed the ship within about half an hour.
+fact=137 passengers and crew died when she burned off New Jersey in September 1934, many of them jumping into a heavy sea in the dark.
+fact=her chief radio operator was hailed as a hero for staying at his set, then years later was jailed for other crimes and suspected of setting the blaze himself.
+fact=still burning, she drifted ashore at Asbury Park, New Jersey and came to rest beside the Convention Hall.
+fact=crowds travelled for miles to gawp at her smouldering hull on the beach, and she sat there for months before being towed away for scrap.
+fact=her loss forced sweeping reforms, including fire-retardant materials, automatic fire doors, ship-wide alarms and compulsory crew fire drills.
+fact=as the Titanic changed the rules on lifeboats, she changed the rules on fire at sea, and both liners are on this soundboard.
+
+[Suquamish.mp3]
+name=the MV Suquamish
+line=Washington State Ferries
+fate=In service
+mmsi=368027230
+fact=a Washington State Ferries car ferry, and one of the few working commuter boats on this soundboard.
+fact=our friend Basil rides her on the Mukilteo to Clinton run across Puget Sound in Washington.
+fact=she is named for the Suquamish tribe of the Pacific Northwest, a name chosen for her in 2016.
+fact=she entered service on October 4, 2018, with her first sailing at half past twelve that afternoon.
+fact=she is the fourth of the Olympic class, sister to the Tokitae, the Samish and the Chimacum.
+fact=she carries 1,500 passengers and 144 cars across five decks, two of them for vehicles.
+fact=she cost about 122 million dollars and was built by Vigor Industrial right there in Seattle.
+fact=her twin diesels make 6,000 horsepower for a service speed of about 17 knots.
+fact=most of the year she works as a relief boat, filling in across the Puget Sound routes while other ferries go for maintenance.
+fact=in the summer peak she settles onto the Mukilteo to Clinton route alongside her sister the Tokitae.
+fact=at 362 feet she is a fraction of the length of the liners here, but she carries more people per trip than the Cunard Sea Goddess II ever did.
+
+[HMS CAPTAIN.mp3]
+name=HMS Captain
+line=Royal Navy
+fate=Capsized 1870 off Cape Finisterre
+fact=a Victorian ironclad of 1869, and one of the first warships to carry her guns in rotating armoured turrets.
+fact=this horn was recorded inside Ship Explorer, the virtual ship game built by your friend Mike Brady from Oceanliner Designs.
+fact=she was the pet project of Captain Cowper Coles, who campaigned for turret ships until the Admiralty let him build one.
+fact=she kept a full set of masts and sails as well as her turrets, so her rigging fought her guns for space.
+fact=her designed freeboard was eight feet, but she came out 735 tons overweight and floated 22 inches too deep.
+fact=that left barely six and a half feet of hull above the water, against fourteen feet on her rival HMS Monarch.
+fact=the Navy's own chief constructor warned she was unstable, and was overruled because the public wanted her built.
+fact=on the night of September 6, 1870 a gale off Cape Finisterre rolled her over and she sank in minutes.
+fact=around 472 men died when she capsized, Coles among them, and only 18 survived by reaching a boat that floated free.
+fact=her court martial found she had been built in deference to public opinion and against the advice of the Controller's department.
+fact=after her loss the Royal Navy made proper stability calculations compulsory, so her disaster reshaped warship design.
+fact=she sits on this soundboard with the Titanic and the Morro Castle, three ships whose losses each rewrote a rulebook.
+
+[BISMARCK.mp3]
+name=the Bismarck
+line=Kriegsmarine
+fate=Sunk 1941 in the North Atlantic
+fact=Germany's most famous battleship, launched in 1939 and lost on her very first operation.
+fact=this horn was recorded inside Ship Explorer, the virtual ship game built by your friend Mike Brady from Oceanliner Designs.
+fact=she broke out into the Atlantic in May 1941 to hunt convoys, with the cruiser Prinz Eugen alongside.
+fact=in the Denmark Strait she opened fire on HMS Hood, the pride of the Royal Navy, and blew her apart in minutes.
+fact=only three men out of more than 1,400 survived the Hood's explosion, one of the worst losses in British naval history.
+fact=Churchill's response was three words that became famous, "Sink the Bismarck," and the hunt was on.
+fact=a shell had already holed her fuel tanks, so she trailed oil across the ocean as she ran for occupied France.
+fact=an obsolete Swordfish biplane from HMS Ark Royal put a torpedo into her stern and jammed her rudders hard over.
+fact=unable to steer, she could only circle while the British battle fleet closed in on her.
+fact=she was sunk on May 27, 1941, and barely a hundred of her roughly 2,200 crew were pulled from the water.
+fact=Robert Ballard found her wreck in 1989, four years after he located the Titanic, also on this soundboard.
