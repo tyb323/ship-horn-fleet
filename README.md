@@ -6,7 +6,7 @@ artwork, facts, and live AIS status.
 Viewers copy a ship's `!horn <name>` command and paste it in chat; the horn plays on
 stream along with a fact about her.
 
-**Live page:** https://USERNAME.github.io/REPO/
+**Live page:** https://tyb323.github.io/ship-horn-fleet/
 
 ## What's here
 | Path | What |
